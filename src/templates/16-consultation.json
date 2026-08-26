@@ -1,0 +1,133 @@
+{
+  "template": {
+    "id": "consultation",
+    "title": "The Consultation",
+    "description": "Consulting people about the decision already framed behind them.",
+    "tags": [
+      "consultation",
+      "participation",
+      "decisions"
+    ],
+    "order": 16
+  },
+  "strip": {
+    "v": 1,
+    "assetSet": 3,
+    "format": "square",
+    "layout": "single",
+    "palette": "cream",
+    "poster": {
+      "number": 16,
+      "title": "THE CONSULTATION",
+      "issue": "№ 16 · CONSULTATION",
+      "footer": "tomcw.xyz",
+      "caption": "\"Just f*cking AI it.\"",
+      "captionY": 929.167,
+      "ruleY": 875.0
+    },
+    "panels": [
+      {
+        "id": "panel-1",
+        "background": "background/plain",
+        "layers": [
+          {
+            "w": 300,
+            "h": 220,
+            "title": "DECISION",
+            "body": "DONE",
+            "bodySize": 58,
+            "footer": "approved yesterday",
+            "id": "consultation-01-card",
+            "type": "card",
+            "x": 620.833,
+            "y": 158.333,
+            "scale": 0.8333
+          },
+          {
+            "scale": 0.45,
+            "shirt": "mustard",
+            "expression": "neutral",
+            "arm": "down",
+            "hair": "flat",
+            "lower": "block",
+            "chest": "",
+            "id": "consultation-02-figure",
+            "type": "figure",
+            "x": 183.333,
+            "y": 600.0,
+            "flipX": false
+          },
+          {
+            "scale": 0.45,
+            "shirt": "green",
+            "expression": "neutral",
+            "arm": "down",
+            "hair": "flat",
+            "lower": "block",
+            "chest": "",
+            "id": "consultation-03-figure",
+            "type": "figure",
+            "x": 283.333,
+            "y": 600.0,
+            "flipX": false
+          },
+          {
+            "scale": 0.45,
+            "shirt": "paper",
+            "expression": "worried",
+            "arm": "down",
+            "hair": "flat",
+            "lower": "block",
+            "chest": "",
+            "id": "consultation-04-figure",
+            "type": "figure",
+            "x": 383.333,
+            "y": 600.0,
+            "flipX": false
+          },
+          {
+            "scale": 0.6,
+            "shirt": "ink",
+            "expression": "smug",
+            "arm": "point",
+            "hair": "flat",
+            "lower": "suit",
+            "chest": "",
+            "id": "consultation-05-figure",
+            "type": "figure",
+            "x": 725.0,
+            "y": 558.333,
+            "flipX": true
+          },
+          {
+            "fontSize": 28,
+            "tailX": 205,
+            "skew": -8,
+            "bold": false,
+            "tail": "bottom",
+            "id": "consultation-06-bubble",
+            "type": "bubble",
+            "x": 516.667,
+            "y": 95.833,
+            "scale": 0.8333,
+            "text": "\"We would really value\nyour input.\""
+          },
+          {
+            "text": "the decision is on the wall",
+            "size": 20,
+            "font": "serif",
+            "align": "middle",
+            "italic": true,
+            "id": "consultation-07-label",
+            "type": "label",
+            "x": 316.667,
+            "y": 700.0,
+            "scale": 0.8333,
+            "ink": "ink"
+          }
+        ]
+      }
+    ],
+    "credit": true
+  }
+}

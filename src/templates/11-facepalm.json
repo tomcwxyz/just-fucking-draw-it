@@ -1,0 +1,91 @@
+{
+  "template": {
+    "id": "facepalm",
+    "title": "The Facepalm",
+    "description": "You asked the machine to challenge you. It says you are absolutely right.",
+    "tags": [
+      "ai",
+      "thinking",
+      "work"
+    ],
+    "order": 11
+  },
+  "strip": {
+    "v": 1,
+    "assetSet": 3,
+    "format": "square",
+    "layout": "single",
+    "palette": "cream",
+    "poster": {
+      "number": 11,
+      "title": "THE FACEPALM",
+      "issue": "№ 11 · THE FACEPALM",
+      "footer": "tomcw.xyz",
+      "caption": "\"Just f*cking AI it.\"",
+      "captionY": 866.667,
+      "ruleY": 808.333
+    },
+    "panels": [
+      {
+        "id": "panel-1",
+        "background": "background/plain",
+        "layers": [
+          {
+            "scale": 0.875,
+            "shirt": "green",
+            "hair": "flat",
+            "expression": "sad",
+            "arm": "facepalm",
+            "id": "facepalm-01-figure",
+            "type": "figure",
+            "x": 466.667,
+            "y": 466.667
+          },
+          {
+            "w": 600,
+            "groundY": 60,
+            "legInset": 50,
+            "id": "facepalm-02-desk",
+            "type": "desk",
+            "x": 250.0,
+            "y": 683.333,
+            "scale": 0.8333
+          },
+          {
+            "scale": 0.8333,
+            "label": "A.I.",
+            "id": "facepalm-03-laptop",
+            "type": "laptop",
+            "x": 583.333,
+            "y": 600.0
+          },
+          {
+            "fontSize": 28,
+            "tailX": 200,
+            "skew": 20,
+            "id": "facepalm-04-bubble",
+            "type": "bubble",
+            "x": 108.333,
+            "y": 208.333,
+            "scale": 0.8333,
+            "text": "\"I asked it to\nchallenge my thinking.\"",
+            "tail": "bottom"
+          },
+          {
+            "fontSize": 26,
+            "tailX": 80,
+            "skew": -10,
+            "id": "facepalm-05-bubble",
+            "type": "bubble",
+            "x": 600.0,
+            "y": 391.667,
+            "scale": 0.8333,
+            "text": "\"Great point!\nYou're absolutely right!\"",
+            "tail": "bottom"
+          }
+        ]
+      }
+    ],
+    "credit": true
+  }
+}

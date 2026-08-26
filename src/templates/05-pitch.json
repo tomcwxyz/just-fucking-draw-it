@@ -1,0 +1,149 @@
+{
+  "template": {
+    "id": "pitch",
+    "title": "The Pitch",
+    "description": "Every slide says A.I. until the last one says £250K.",
+    "tags": [
+      "consulting",
+      "ai",
+      "pitch"
+    ],
+    "order": 5
+  },
+  "strip": {
+    "v": 1,
+    "assetSet": 3,
+    "format": "square",
+    "layout": "single",
+    "palette": "cream",
+    "poster": {
+      "number": 5,
+      "title": "",
+      "issue": "№ 05 · THE PITCH",
+      "footer": "tomcw.xyz",
+      "caption": "\"Just f*cking AI it.\"",
+      "captionY": 975.0,
+      "ruleY": null
+    },
+    "panels": [
+      {
+        "id": "panel-1",
+        "background": "background/plain",
+        "layers": [
+          {
+            "w": 240,
+            "h": 170,
+            "title": "01 — DISCOVERY",
+            "body": "A.I.",
+            "id": "pitch-01-card",
+            "type": "card",
+            "x": 83.333,
+            "y": 183.333,
+            "scale": 0.8333
+          },
+          {
+            "w": 240,
+            "h": 170,
+            "title": "02 — STRATEGY",
+            "body": "A.I.",
+            "id": "pitch-02-card",
+            "type": "card",
+            "x": 308.333,
+            "y": 183.333,
+            "scale": 0.8333
+          },
+          {
+            "w": 240,
+            "h": 170,
+            "title": "03 — DELIVERY",
+            "body": "A.I.",
+            "id": "pitch-03-card",
+            "type": "card",
+            "x": 533.333,
+            "y": 183.333,
+            "scale": 0.8333
+          },
+          {
+            "w": 240,
+            "h": 170,
+            "title": "04 — INVESTMENT",
+            "body": "£250K",
+            "bodySize": 42,
+            "id": "pitch-04-card",
+            "type": "card",
+            "x": 758.333,
+            "y": 183.333,
+            "scale": 0.8333
+          },
+          {
+            "w": 800,
+            "h": 380,
+            "bold": true,
+            "title": "02 — STRATEGY",
+            "titleSize": 16,
+            "titleSpace": 3,
+            "titleY": 60,
+            "rule": true,
+            "ruleW": 300,
+            "body": "A.I.",
+            "bodySize": 200,
+            "bodyY": 260,
+            "footer": "\"a transformative leveraging-AI-first approach\"",
+            "footerY": 340,
+            "id": "pitch-05-card",
+            "type": "card",
+            "x": 166.667,
+            "y": 366.667,
+            "scale": 0.8333
+          },
+          {
+            "scale": 0.5167,
+            "shirt": "ink",
+            "lower": "suit",
+            "hair": "flat",
+            "expression": "smug",
+            "arm": "point",
+            "id": "pitch-06-figure",
+            "type": "figure",
+            "x": 908.333,
+            "y": 675.0
+          },
+          {
+            "scale": 0.5,
+            "shirt": "green",
+            "hair": "flat",
+            "expression": "neutral",
+            "id": "pitch-07-figure",
+            "type": "figure",
+            "x": 125.0,
+            "y": 750.0
+          },
+          {
+            "scale": 0.4167,
+            "shirt": "mustard",
+            "hair": "none",
+            "expression": "sad",
+            "id": "pitch-08-figure",
+            "type": "figure",
+            "x": 187.5,
+            "y": 766.667
+          },
+          {
+            "fontSize": 18,
+            "radius": 15,
+            "tailX": 140,
+            "skew": -10,
+            "id": "pitch-09-bubble",
+            "type": "bubble",
+            "x": 83.333,
+            "y": 833.333,
+            "scale": 0.8333,
+            "text": "\"...but what would you\nactually be doing?\"",
+            "tail": "bottom"
+          }
+        ]
+      }
+    ],
+    "credit": true
+  }
+}

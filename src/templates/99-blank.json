@@ -1,0 +1,36 @@
+{
+  "template": {
+    "id": "blank",
+    "title": "Blank canvas",
+    "description": "Start with nothing and make your own organisational nonsense.",
+    "tags": [
+      "blank",
+      "remix"
+    ],
+    "order": 0
+  },
+  "strip": {
+    "v": 1,
+    "assetSet": 3,
+    "format": "square",
+    "layout": "single",
+    "palette": "cream",
+    "poster": {
+      "number": 0,
+      "title": "UNTITLED",
+      "issue": "№ 00 · UNTITLED",
+      "footer": "tomcw.xyz",
+      "caption": "\"Just f*cking AI it.\"",
+      "captionY": 866.667,
+      "ruleY": 808.333
+    },
+    "panels": [
+      {
+        "id": "panel-1",
+        "background": "background/plain",
+        "layers": []
+      }
+    ],
+    "credit": true
+  }
+}

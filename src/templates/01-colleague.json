@@ -1,0 +1,114 @@
+{
+  "template": {
+    "id": "colleague",
+    "title": "The Colleague",
+    "description": "A solution offered before the problem has finished speaking.",
+    "tags": [
+      "work",
+      "ai",
+      "colleagues"
+    ],
+    "order": 1
+  },
+  "strip": {
+    "v": 1,
+    "assetSet": 3,
+    "format": "square",
+    "layout": "single",
+    "palette": "cream",
+    "poster": {
+      "number": 1,
+      "title": "THE COLLEAGUE",
+      "issue": "№ 01 · THE COLLEAGUE",
+      "footer": "tomcw.xyz",
+      "caption": "\"Just f*cking AI it.\"",
+      "captionY": 866.667,
+      "ruleY": 808.333
+    },
+    "panels": [
+      {
+        "id": "panel-1",
+        "background": "background/plain",
+        "layers": [
+          {
+            "scale": 0.8333,
+            "shirt": "accent",
+            "hair": "flat",
+            "expression": "sad",
+            "arm": "down",
+            "id": "colleague-01-figure",
+            "type": "figure",
+            "x": 316.667,
+            "y": 462.5
+          },
+          {
+            "w": 320,
+            "groundY": 100,
+            "legInset": 30,
+            "books": true,
+            "booksX": 60,
+            "id": "colleague-02-desk",
+            "type": "desk",
+            "x": 150.0,
+            "y": 650.0,
+            "scale": 0.8333
+          },
+          {
+            "scale": 0.8333,
+            "shirt": "green",
+            "hair": "flat",
+            "expression": "neutral",
+            "arm": "down",
+            "id": "colleague-03-figure",
+            "type": "figure",
+            "x": 754.167,
+            "y": 416.667
+          },
+          {
+            "w": 320,
+            "groundY": 80,
+            "legInset": 30,
+            "id": "colleague-04-desk",
+            "type": "desk",
+            "x": 583.333,
+            "y": 666.667,
+            "scale": 0.8333
+          },
+          {
+            "scale": 0.8333,
+            "label": "A.I.",
+            "id": "colleague-05-laptop",
+            "type": "laptop",
+            "x": 725.0,
+            "y": 575.0
+          },
+          {
+            "fontSize": 32,
+            "tailX": 210,
+            "skew": 15,
+            "id": "colleague-06-bubble",
+            "type": "bubble",
+            "x": 108.333,
+            "y": 312.5,
+            "scale": 0.8333,
+            "text": "\"I'm really struggling\nwith this client...\"",
+            "tail": "bottom"
+          },
+          {
+            "fontSize": 32,
+            "tailX": 345,
+            "skew": 0,
+            "id": "colleague-07-bubble",
+            "type": "bubble",
+            "x": 500.0,
+            "y": 195.833,
+            "scale": 0.8333,
+            "text": "\"hang on, let me just AI that...\"",
+            "tail": "bottom"
+          }
+        ]
+      }
+    ],
+    "credit": true
+  }
+}

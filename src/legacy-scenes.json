@@ -1,0 +1,1032 @@
+[
+  {
+    "name": "06 · The Standup",
+    "issue": "№ 06 · THE STANDUP",
+    "title": "THE STANDUP",
+    "caption": "\"Just f*cking AI it.\"",
+    "captionY": 1040,
+    "ruleY": 970,
+    "els": [
+      {
+        "kind": "figure",
+        "x": 235,
+        "y": 648,
+        "scale": 0.62,
+        "shirt": "#5B8A72",
+        "hair": "flat",
+        "expression": "smug",
+        "arm": "raised"
+      },
+      {
+        "kind": "figure",
+        "x": 415,
+        "y": 658,
+        "scale": 0.6,
+        "shirt": "#C9A84C",
+        "hair": "side",
+        "expression": "zen",
+        "arm": "down"
+      },
+      {
+        "kind": "figure",
+        "x": 595,
+        "y": 650,
+        "scale": 0.62,
+        "shirt": "#C73E22",
+        "hair": "spiky",
+        "expression": "smug",
+        "arm": "down"
+      },
+      {
+        "kind": "figure",
+        "x": 775,
+        "y": 658,
+        "scale": 0.6,
+        "shirt": "#4A8B8C",
+        "hair": "flat",
+        "expression": "happy",
+        "arm": "down"
+      },
+      {
+        "kind": "figure",
+        "x": 955,
+        "y": 652,
+        "scale": 0.62,
+        "shirt": "#1a1a1a",
+        "hair": "none",
+        "expression": "zen",
+        "arm": "down",
+        "lower": "suit"
+      },
+      {
+        "kind": "desk",
+        "x": 120,
+        "y": 822,
+        "w": 960,
+        "groundY": 78,
+        "legInset": 40
+      },
+      {
+        "kind": "label",
+        "x": 415,
+        "y": 600,
+        "text": "\"AI'd it.\"",
+        "font": "serif",
+        "size": 22,
+        "align": "middle"
+      },
+      {
+        "kind": "label",
+        "x": 595,
+        "y": 588,
+        "text": "\"AI'd it.\"",
+        "font": "serif",
+        "size": 22,
+        "align": "middle"
+      },
+      {
+        "kind": "label",
+        "x": 775,
+        "y": 600,
+        "text": "\"AI'd it.\"",
+        "font": "serif",
+        "size": 22,
+        "align": "middle"
+      },
+      {
+        "kind": "label",
+        "x": 955,
+        "y": 592,
+        "text": "\"...AI'd the\nstand-up.\"",
+        "font": "serif",
+        "size": 22,
+        "align": "middle"
+      },
+      {
+        "kind": "bubble",
+        "x": 110,
+        "y": 380,
+        "lines": [
+          "\"Quick round —",
+          "what did everyone",
+          "ship yesterday?\""
+        ],
+        "fontSize": 28,
+        "tailX": 150,
+        "skew": 30
+      }
+    ]
+  },
+  {
+    "name": "07 · The Onboarding",
+    "issue": "№ 07 · THE ONBOARDING",
+    "title": "THE ONBOARDING",
+    "caption": "\"Just f*cking AI it.\"",
+    "captionY": 1040,
+    "ruleY": 970,
+    "els": [
+      {
+        "kind": "figure",
+        "x": 300,
+        "y": 612,
+        "scale": 0.85,
+        "shirt": "#C9A84C",
+        "hair": "flat",
+        "expression": "worried",
+        "arm": "down"
+      },
+      {
+        "kind": "robot",
+        "x": 470,
+        "y": 612,
+        "scale": 0.62,
+        "color": "#8a8d86",
+        "expression": "happy"
+      },
+      {
+        "kind": "desk",
+        "x": 150,
+        "y": 800,
+        "w": 520,
+        "groundY": 100,
+        "legInset": 40
+      },
+      {
+        "kind": "figure",
+        "x": 935,
+        "y": 545,
+        "scale": 1,
+        "shirt": "#1a1a1a",
+        "lower": "suit",
+        "hair": "side",
+        "expression": "smug",
+        "arm": "point",
+        "flip": true
+      },
+      {
+        "kind": "bubble",
+        "x": 600,
+        "y": 150,
+        "lines": [
+          "\"This is your onboarding buddy.",
+          "He never sleeps, never books",
+          "leave, and never disagrees.\""
+        ],
+        "fontSize": 26,
+        "tailX": 480,
+        "skew": 30
+      },
+      {
+        "kind": "bubble",
+        "x": 120,
+        "y": 360,
+        "lines": [
+          "\"...is it just me,",
+          "or is that a laptop?\""
+        ],
+        "fontSize": 26,
+        "tailX": 180,
+        "skew": 10
+      }
+    ]
+  },
+  {
+    "name": "08 · The All-Hands",
+    "issue": "№ 08 · THE ALL-HANDS",
+    "title": "THE ALL-HANDS",
+    "caption": "\"Just f*cking AI it.\"",
+    "captionY": 1115,
+    "ruleY": 1050,
+    "els": [
+      {
+        "kind": "whiteboard",
+        "x": 230,
+        "y": 150,
+        "w": 740,
+        "h": 470,
+        "header": "ALL-HANDS · Q3",
+        "big": "A.I.",
+        "bigSize": 210,
+        "crossed": [
+          "headcount",
+          "the roadmap",
+          "your bonus"
+        ]
+      },
+      {
+        "kind": "figure",
+        "x": 600,
+        "y": 700,
+        "scale": 0.62,
+        "shirt": "#1a1a1a",
+        "lower": "suit",
+        "hair": "flat",
+        "expression": "smug",
+        "arm": "raised"
+      },
+      {
+        "kind": "rule",
+        "x": 120,
+        "y": 905,
+        "w": 960,
+        "weight": 2.5
+      },
+      {
+        "kind": "figure",
+        "x": 175,
+        "y": 858,
+        "scale": 0.3,
+        "shirt": "#5B8A72",
+        "hair": "flat",
+        "expression": "neutral"
+      },
+      {
+        "kind": "figure",
+        "x": 270,
+        "y": 862,
+        "scale": 0.3,
+        "shirt": "#C73E22",
+        "hair": "spiky",
+        "expression": "neutral"
+      },
+      {
+        "kind": "figure",
+        "x": 365,
+        "y": 858,
+        "scale": 0.3,
+        "shirt": "#C9A84C",
+        "hair": "side",
+        "expression": "sad"
+      },
+      {
+        "kind": "figure",
+        "x": 460,
+        "y": 862,
+        "scale": 0.3,
+        "shirt": "#4A8B8C",
+        "hair": "flat",
+        "expression": "neutral"
+      },
+      {
+        "kind": "figure",
+        "x": 740,
+        "y": 860,
+        "scale": 0.3,
+        "shirt": "#5B8A72",
+        "hair": "none",
+        "expression": "neutral"
+      },
+      {
+        "kind": "figure",
+        "x": 835,
+        "y": 858,
+        "scale": 0.3,
+        "shirt": "#C9A84C",
+        "hair": "flat",
+        "expression": "worried"
+      },
+      {
+        "kind": "figure",
+        "x": 930,
+        "y": 862,
+        "scale": 0.3,
+        "shirt": "#C73E22",
+        "hair": "side",
+        "expression": "neutral"
+      },
+      {
+        "kind": "figure",
+        "x": 1020,
+        "y": 858,
+        "scale": 0.3,
+        "shirt": "#1a1a1a",
+        "hair": "flat",
+        "expression": "sad"
+      },
+      {
+        "kind": "bubble",
+        "x": 690,
+        "y": 660,
+        "lines": [
+          "\"Any questions?\""
+        ],
+        "fontSize": 26,
+        "tailX": 90,
+        "skew": -20
+      },
+      {
+        "kind": "label",
+        "x": 600,
+        "y": 980,
+        "text": "( silence )",
+        "font": "serif",
+        "size": 24,
+        "align": "middle"
+      }
+    ]
+  },
+  {
+    "name": "09 · The Funding",
+    "issue": "№ 09 · THE FUNDING",
+    "title": "THE FUNDING",
+    "caption": "\"Just f*cking AI it.\"",
+    "captionY": 1040,
+    "ruleY": 970,
+    "els": [
+      {
+        "kind": "figure",
+        "x": 600,
+        "y": 645,
+        "scale": 0.74,
+        "shirt": "#C73E22",
+        "hair": "flat",
+        "expression": "happy",
+        "arm": "rub",
+        "chest": "AI"
+      },
+      {
+        "kind": "label",
+        "x": 600,
+        "y": 548,
+        "text": "£250,000",
+        "font": "serif",
+        "size": 34,
+        "align": "middle",
+        "italic": false,
+        "color": "#C73E22"
+      },
+      {
+        "kind": "label",
+        "x": 508,
+        "y": 632,
+        "text": "→",
+        "font": "serif",
+        "size": 30,
+        "align": "middle",
+        "italic": false
+      },
+      {
+        "kind": "label",
+        "x": 692,
+        "y": 632,
+        "text": "←",
+        "font": "serif",
+        "size": 30,
+        "align": "middle",
+        "italic": false
+      },
+      {
+        "kind": "figure",
+        "x": 250,
+        "y": 615,
+        "scale": 0.8,
+        "shirt": "#5B8A72",
+        "hair": "flat",
+        "expression": "smug",
+        "arm": "down"
+      },
+      {
+        "kind": "desk",
+        "x": 110,
+        "y": 805,
+        "w": 320,
+        "groundY": 95,
+        "legInset": 32
+      },
+      {
+        "kind": "laptop",
+        "x": 270,
+        "y": 718,
+        "scale": 0.9,
+        "label": "A.I."
+      },
+      {
+        "kind": "figure",
+        "x": 950,
+        "y": 615,
+        "scale": 0.8,
+        "shirt": "#1a1a1a",
+        "lower": "suit",
+        "hair": "side",
+        "expression": "smug",
+        "arm": "down"
+      },
+      {
+        "kind": "desk",
+        "x": 770,
+        "y": 805,
+        "w": 320,
+        "groundY": 95,
+        "legInset": 32
+      },
+      {
+        "kind": "laptop",
+        "x": 930,
+        "y": 718,
+        "scale": 0.9,
+        "label": "A.I."
+      },
+      {
+        "kind": "label",
+        "x": 600,
+        "y": 905,
+        "text": "( and nothing got better )",
+        "font": "serif",
+        "size": 19,
+        "align": "middle"
+      },
+      {
+        "kind": "bubble",
+        "x": 95,
+        "y": 285,
+        "lines": [
+          "\"We had AI",
+          "write the bid.\""
+        ],
+        "fontSize": 26,
+        "tailX": 195,
+        "skew": 18
+      },
+      {
+        "kind": "bubble",
+        "x": 760,
+        "y": 250,
+        "lines": [
+          "\"And we had AI",
+          "read it.\""
+        ],
+        "fontSize": 26,
+        "tailX": 130,
+        "skew": -8
+      }
+    ]
+  },
+  {
+    "name": "10 · The Wasteland",
+    "issue": "№ 10 · THE WASTELAND",
+    "title": "THE WASTELAND",
+    "caption": "\"Just f*cking AI it.\"",
+    "captionY": 1115,
+    "ruleY": 1050,
+    "els": [
+      {
+        "kind": "wasteland",
+        "x": 100,
+        "y": 880,
+        "w": 1000
+      },
+      {
+        "kind": "figure",
+        "x": 400,
+        "y": 690,
+        "scale": 0.9,
+        "shirt": "#C73E22",
+        "hair": "flat",
+        "expression": "zen",
+        "arm": "down"
+      },
+      {
+        "kind": "robot",
+        "x": 780,
+        "y": 612,
+        "scale": 0.85,
+        "color": "#8a8d86",
+        "expression": "happy"
+      },
+      {
+        "kind": "bubble",
+        "x": 700,
+        "y": 250,
+        "lines": [
+          "\"Efficiency:",
+          "100%.\""
+        ],
+        "fontSize": 28,
+        "tailX": 110,
+        "skew": 0
+      },
+      {
+        "kind": "bubble",
+        "x": 230,
+        "y": 360,
+        "lines": [
+          "\"...did we win?\""
+        ],
+        "fontSize": 28,
+        "tailX": 180,
+        "skew": 0
+      }
+    ]
+  },
+  {
+    "name": "11 · The Facepalm",
+    "issue": "№ 11 · THE FACEPALM",
+    "title": "THE FACEPALM",
+    "caption": "\"Just f*cking AI it.\"",
+    "captionY": 1040,
+    "ruleY": 970,
+    "els": [
+      {
+        "kind": "figure",
+        "x": 560,
+        "y": 560,
+        "scale": 1.05,
+        "shirt": "#5B8A72",
+        "hair": "flat",
+        "expression": "sad",
+        "arm": "facepalm"
+      },
+      {
+        "kind": "desk",
+        "x": 300,
+        "y": 820,
+        "w": 600,
+        "groundY": 60,
+        "legInset": 50
+      },
+      {
+        "kind": "laptop",
+        "x": 700,
+        "y": 720,
+        "scale": 1,
+        "label": "A.I."
+      },
+      {
+        "kind": "bubble",
+        "x": 130,
+        "y": 250,
+        "lines": [
+          "\"I asked it to",
+          "challenge my thinking.\""
+        ],
+        "fontSize": 28,
+        "tailX": 200,
+        "skew": 20
+      },
+      {
+        "kind": "bubble",
+        "x": 720,
+        "y": 470,
+        "lines": [
+          "\"Great point!",
+          "You're absolutely right!\""
+        ],
+        "fontSize": 26,
+        "tailX": 80,
+        "skew": -10
+      }
+    ]
+  },
+  {
+    "name": "01 · The Colleague",
+    "issue": "№ 01 · THE COLLEAGUE",
+    "title": "THE COLLEAGUE",
+    "caption": "\"Just f*cking AI it.\"",
+    "captionY": 1040,
+    "ruleY": 970,
+    "els": [
+      {
+        "kind": "figure",
+        "x": 380,
+        "y": 555,
+        "scale": 1,
+        "shirt": "#C73E22",
+        "hair": "flat",
+        "expression": "sad",
+        "arm": "down"
+      },
+      {
+        "kind": "desk",
+        "x": 180,
+        "y": 780,
+        "w": 320,
+        "groundY": 100,
+        "legInset": 30,
+        "books": true,
+        "booksX": 60
+      },
+      {
+        "kind": "figure",
+        "x": 905,
+        "y": 500,
+        "scale": 1,
+        "shirt": "#5B8A72",
+        "hair": "flat",
+        "expression": "neutral",
+        "arm": "down"
+      },
+      {
+        "kind": "desk",
+        "x": 700,
+        "y": 800,
+        "w": 320,
+        "groundY": 80,
+        "legInset": 30
+      },
+      {
+        "kind": "laptop",
+        "x": 870,
+        "y": 690,
+        "scale": 1,
+        "label": "A.I."
+      },
+      {
+        "kind": "bubble",
+        "x": 130,
+        "y": 375,
+        "lines": [
+          "\"I'm really struggling",
+          "with this client...\""
+        ],
+        "fontSize": 32,
+        "tailX": 210,
+        "skew": 15
+      },
+      {
+        "kind": "bubble",
+        "x": 600,
+        "y": 235,
+        "lines": [
+          "\"hang on, let me just AI that...\""
+        ],
+        "fontSize": 32,
+        "tailX": 345,
+        "skew": 0
+      }
+    ]
+  },
+  {
+    "name": "02 · The Meeting",
+    "issue": "№ 02 · MEETING",
+    "title": "THE MEETING",
+    "caption": "\"Just f*cking AI it.\"",
+    "captionY": 1040,
+    "ruleY": 970,
+    "els": [
+      {
+        "kind": "figure",
+        "x": 246,
+        "y": 640,
+        "scale": 0.8,
+        "shirt": "#5B8A72",
+        "hair": "flat",
+        "expression": "zen",
+        "arm": "raised"
+      },
+      {
+        "kind": "figure",
+        "x": 380,
+        "y": 668,
+        "scale": 0.6,
+        "shirt": "#EFE9DA",
+        "hair": "flat",
+        "expression": "neutral",
+        "arm": "down"
+      },
+      {
+        "kind": "figure",
+        "x": 580,
+        "y": 625,
+        "scale": 0.85,
+        "shirt": "#1a1a1a",
+        "lower": "suit",
+        "hair": "flat",
+        "expression": "happy",
+        "arm": "down"
+      },
+      {
+        "kind": "figure",
+        "x": 760,
+        "y": 668,
+        "scale": 0.6,
+        "shirt": "#C73E22",
+        "hair": "flat",
+        "expression": "glasses",
+        "arm": "down"
+      },
+      {
+        "kind": "figure",
+        "x": 910,
+        "y": 668,
+        "scale": 0.6,
+        "shirt": "#C9A84C",
+        "hair": "flat",
+        "expression": "zen",
+        "arm": "down"
+      },
+      {
+        "kind": "desk",
+        "x": 120,
+        "y": 820,
+        "w": 960,
+        "groundY": 80,
+        "legInset": 40
+      },
+      {
+        "kind": "label",
+        "x": 980,
+        "y": 660,
+        "text": "yes!",
+        "font": "serif",
+        "size": 14
+      },
+      {
+        "kind": "bubble",
+        "x": 80,
+        "y": 335,
+        "lines": [
+          "\"We've got a real retention",
+          "problem with frontline staff —",
+          "people are burning out.\""
+        ],
+        "fontSize": 28,
+        "tailX": 240,
+        "skew": 20
+      },
+      {
+        "kind": "bubble",
+        "x": 640,
+        "y": 155,
+        "lines": [
+          "\"Have we considered",
+          "throwing some AI at it?",
+          "Chatbot? Wellbeing app?\""
+        ],
+        "fontSize": 30,
+        "tailX": 160,
+        "skew": -20
+      }
+    ]
+  },
+  {
+    "name": "03 · The Strategy",
+    "issue": "№ 03 · STRATEGY",
+    "title": "THE STRATEGY",
+    "caption": "\"Just f*cking AI it.\"",
+    "captionY": 1115,
+    "ruleY": 1050,
+    "els": [
+      {
+        "kind": "whiteboard",
+        "x": 220,
+        "y": 220,
+        "w": 760,
+        "h": 540,
+        "header": "STRATEGY 2026—2030",
+        "big": "A.I.",
+        "bigSize": 240,
+        "crossed": [
+          "staff training",
+          "better processes",
+          "listening to users"
+        ]
+      },
+      {
+        "kind": "figure",
+        "x": 1065,
+        "y": 750,
+        "scale": 1,
+        "shirt": "#1a1a1a",
+        "lower": "suit",
+        "hair": "side",
+        "expression": "smug",
+        "arm": "point"
+      },
+      {
+        "kind": "rule",
+        "x": 120,
+        "y": 980,
+        "w": 960,
+        "weight": 2.5
+      },
+      {
+        "kind": "figure",
+        "x": 140,
+        "y": 850,
+        "scale": 0.6,
+        "shirt": "#5B8A72",
+        "hair": "flat",
+        "expression": "neutral"
+      },
+      {
+        "kind": "figure",
+        "x": 100,
+        "y": 890,
+        "scale": 0.5,
+        "shirt": "#C9A84C",
+        "hair": "none",
+        "expression": "neutral"
+      },
+      {
+        "kind": "bubble",
+        "x": 690,
+        "y": 65,
+        "lines": [
+          "\"I think we've finally cracked",
+          "our transformation plan.\""
+        ],
+        "fontSize": 28,
+        "tailX": 250,
+        "skew": -10
+      }
+    ]
+  },
+  {
+    "name": "04 · The Interview",
+    "issue": "№ 04 · INTERVIEW",
+    "title": "THE INTERVIEW",
+    "caption": "\"Just f*cking AI it.\"",
+    "captionY": 1115,
+    "ruleY": 1050,
+    "els": [
+      {
+        "kind": "figure",
+        "x": 370,
+        "y": 630,
+        "scale": 0.78,
+        "shirt": "#5B8A72",
+        "hair": "flat",
+        "expression": "neutral",
+        "arm": "down"
+      },
+      {
+        "kind": "figure",
+        "x": 490,
+        "y": 640,
+        "scale": 0.72,
+        "shirt": "#C9A84C",
+        "hair": "flat",
+        "expression": "surprised",
+        "arm": "down"
+      },
+      {
+        "kind": "desk",
+        "x": 320,
+        "y": 820,
+        "w": 560,
+        "groundY": 160,
+        "legInset": 30
+      },
+      {
+        "kind": "figure",
+        "x": 780,
+        "y": 615,
+        "scale": 0.9,
+        "shirt": "#C73E22",
+        "hair": "flat",
+        "expression": "happy",
+        "arm": "down"
+      },
+      {
+        "kind": "rule",
+        "x": 120,
+        "y": 980,
+        "w": 960,
+        "weight": 2.5
+      },
+      {
+        "kind": "bubble",
+        "x": 80,
+        "y": 235,
+        "lines": [
+          "\"Tell us about a time you",
+          "led a team through a really",
+          "difficult organisational change.\""
+        ],
+        "fontSize": 26,
+        "tailX": 270,
+        "skew": 20
+      },
+      {
+        "kind": "bubble",
+        "x": 600,
+        "y": 65,
+        "lines": [
+          "\"I'd use AI for that.\"",
+          "(long pause)"
+        ],
+        "fontSize": 32,
+        "bold": true,
+        "tailX": 180,
+        "skew": -10
+      }
+    ]
+  },
+  {
+    "name": "05 · The Pitch",
+    "issue": "№ 05 · THE PITCH",
+    "title": "",
+    "footer": "tomcw.xyz",
+    "caption": "\"Just f*cking AI it.\"",
+    "captionY": 1170,
+    "ruleY": null,
+    "els": [
+      {
+        "kind": "card",
+        "x": 100,
+        "y": 220,
+        "w": 240,
+        "h": 170,
+        "title": "01 — DISCOVERY",
+        "body": "A.I."
+      },
+      {
+        "kind": "card",
+        "x": 370,
+        "y": 220,
+        "w": 240,
+        "h": 170,
+        "title": "02 — STRATEGY",
+        "body": "A.I."
+      },
+      {
+        "kind": "card",
+        "x": 640,
+        "y": 220,
+        "w": 240,
+        "h": 170,
+        "title": "03 — DELIVERY",
+        "body": "A.I."
+      },
+      {
+        "kind": "card",
+        "x": 910,
+        "y": 220,
+        "w": 240,
+        "h": 170,
+        "title": "04 — INVESTMENT",
+        "body": "£250K",
+        "bodySize": 42
+      },
+      {
+        "kind": "card",
+        "x": 200,
+        "y": 440,
+        "w": 800,
+        "h": 380,
+        "bold": true,
+        "title": "02 — STRATEGY",
+        "titleSize": 16,
+        "titleSpace": 3,
+        "titleY": 60,
+        "rule": true,
+        "ruleW": 300,
+        "body": "A.I.",
+        "bodySize": 200,
+        "bodyY": 260,
+        "footer": "\"a transformative leveraging-AI-first approach\"",
+        "footerY": 340
+      },
+      {
+        "kind": "figure",
+        "x": 1090,
+        "y": 810,
+        "scale": 0.62,
+        "shirt": "#1a1a1a",
+        "lower": "suit",
+        "hair": "flat",
+        "expression": "smug",
+        "arm": "point"
+      },
+      {
+        "kind": "figure",
+        "x": 150,
+        "y": 900,
+        "scale": 0.6,
+        "shirt": "#5B8A72",
+        "hair": "flat",
+        "expression": "neutral"
+      },
+      {        "kind": "figure",
+        "x": 225,
+        "y": 920,
+        "scale": 0.5,
+        "shirt": "#C9A84C",
+        "hair": "none",
+        "expression": "sad"
+      },
+      {
+        "kind": "bubble",
+        "x": 100,
+        "y": 1000,
+        "lines": [
+          "\"...but what would you",
+          "actually be doing?\""
+        ],
+        "fontSize": 18,
+        "radius": 15,
+        "tailX": 140,
+        "skew": -10
+      }
+    ]
+  },
+  {
+    "name": "Blank canvas",
+    "issue": "№ 00 · UNTITLED",
+    "title": "UNTITLED",
+    "caption": "\"Just f*cking AI it.\"",
+    "captionY": 1040,
+    "ruleY": 970,
+    "els": []
+  }
+]

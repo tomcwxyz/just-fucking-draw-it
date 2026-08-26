@@ -1,0 +1,105 @@
+{
+  "template": {
+    "id": "pilot",
+    "title": "The Pilot",
+    "description": "A beautifully successful pilot, preserved safely where nobody can scale it.",
+    "tags": [
+      "pilots",
+      "innovation",
+      "organisations"
+    ],
+    "order": 13
+  },
+  "strip": {
+    "v": 1,
+    "assetSet": 3,
+    "format": "square",
+    "layout": "single",
+    "palette": "cream",
+    "poster": {
+      "number": 13,
+      "title": "THE PILOT",
+      "issue": "№ 13 · PILOT",
+      "footer": "tomcw.xyz",
+      "caption": "\"Just f*cking AI it.\"",
+      "captionY": 929.167,
+      "ruleY": 875.0
+    },
+    "panels": [
+      {
+        "id": "panel-1",
+        "background": "background/plain",
+        "layers": [
+          {
+            "w": 570,
+            "h": 420,
+            "title": "SUCCESSFUL PILOT",
+            "body": "✓",
+            "bodySize": 120,
+            "footer": "PLEASE DO NOT SCALE",
+            "id": "pilot-01-card",
+            "type": "card",
+            "x": 262.5,
+            "y": 262.5,
+            "scale": 0.8333
+          },
+          {
+            "text": "DISPLAY ONLY",
+            "size": 15,
+            "font": "mono",
+            "align": "middle",
+            "italic": false,
+            "id": "pilot-02-label",
+            "type": "label",
+            "x": 500.0,
+            "y": 654.167,
+            "scale": 0.8333,
+            "ink": "accent"
+          },
+          {
+            "scale": 0.5167,
+            "shirt": "mustard",
+            "expression": "neutral",
+            "arm": "down",
+            "hair": "flat",
+            "lower": "block",
+            "chest": "",
+            "id": "pilot-03-figure",
+            "type": "figure",
+            "x": 158.333,
+            "y": 612.5,
+            "flipX": false
+          },
+          {
+            "scale": 0.5167,
+            "shirt": "ink",
+            "expression": "smug",
+            "arm": "point",
+            "hair": "flat",
+            "lower": "suit",
+            "chest": "",
+            "id": "pilot-04-figure",
+            "type": "figure",
+            "x": 841.667,
+            "y": 612.5,
+            "flipX": true
+          },
+          {
+            "fontSize": 27,
+            "tailX": 190,
+            "skew": -10,
+            "bold": false,
+            "tail": "bottom",
+            "id": "pilot-05-bubble",
+            "type": "bubble",
+            "x": 612.5,
+            "y": 120.833,
+            "scale": 0.8333,
+            "text": "\"It worked beautifully.\nSo naturally we stopped.\""
+          }
+        ]
+      }
+    ],
+    "credit": true
+  }
+}

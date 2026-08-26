@@ -1,0 +1,139 @@
+{
+  "template": {
+    "id": "meeting",
+    "title": "The Meeting",
+    "description": "The important question nobody in the meeting answers.",
+    "tags": [
+      "meetings",
+      "ai",
+      "work"
+    ],
+    "order": 2
+  },
+  "strip": {
+    "v": 1,
+    "assetSet": 3,
+    "format": "square",
+    "layout": "single",
+    "palette": "cream",
+    "poster": {
+      "number": 2,
+      "title": "THE MEETING",
+      "issue": "№ 02 · MEETING",
+      "footer": "tomcw.xyz",
+      "caption": "\"Just f*cking AI it.\"",
+      "captionY": 866.667,
+      "ruleY": 808.333
+    },
+    "panels": [
+      {
+        "id": "panel-1",
+        "background": "background/plain",
+        "layers": [
+          {
+            "scale": 0.6667,
+            "shirt": "green",
+            "hair": "flat",
+            "expression": "zen",
+            "arm": "raised",
+            "id": "meeting-01-figure",
+            "type": "figure",
+            "x": 205.0,
+            "y": 533.333
+          },
+          {
+            "scale": 0.5,
+            "shirt": "paper",
+            "hair": "flat",
+            "expression": "neutral",
+            "arm": "down",
+            "id": "meeting-02-figure",
+            "type": "figure",
+            "x": 316.667,
+            "y": 556.667
+          },
+          {
+            "scale": 0.7083,
+            "shirt": "ink",
+            "lower": "suit",
+            "hair": "flat",
+            "expression": "happy",
+            "arm": "down",
+            "id": "meeting-03-figure",
+            "type": "figure",
+            "x": 483.333,
+            "y": 520.833
+          },
+          {
+            "scale": 0.5,
+            "shirt": "accent",
+            "hair": "flat",
+            "expression": "glasses",
+            "arm": "down",
+            "id": "meeting-04-figure",
+            "type": "figure",
+            "x": 633.333,
+            "y": 556.667
+          },
+          {
+            "scale": 0.5,
+            "shirt": "mustard",
+            "hair": "flat",
+            "expression": "zen",
+            "arm": "down",
+            "id": "meeting-05-figure",
+            "type": "figure",
+            "x": 758.333,
+            "y": 556.667
+          },
+          {
+            "w": 960,
+            "groundY": 80,
+            "legInset": 40,
+            "id": "meeting-06-desk",
+            "type": "desk",
+            "x": 100.0,
+            "y": 683.333,
+            "scale": 0.8333
+          },
+          {
+            "text": "yes!",
+            "font": "serif",
+            "size": 14,
+            "id": "meeting-07-label",
+            "type": "label",
+            "x": 816.667,
+            "y": 550.0,
+            "scale": 0.8333,
+            "ink": "ink"
+          },
+          {
+            "fontSize": 28,
+            "tailX": 240,
+            "skew": 20,
+            "id": "meeting-08-bubble",
+            "type": "bubble",
+            "x": 66.667,
+            "y": 279.167,
+            "scale": 0.8333,
+            "text": "\"We've got a real retention\nproblem with frontline staff —\npeople are burning out.\"",
+            "tail": "bottom"
+          },
+          {
+            "fontSize": 30,
+            "tailX": 160,
+            "skew": -20,
+            "id": "meeting-09-bubble",
+            "type": "bubble",
+            "x": 533.333,
+            "y": 129.167,
+            "scale": 0.8333,
+            "text": "\"Have we considered\nthrowing some AI at it?\nChatbot? Wellbeing app?\"",
+            "tail": "bottom"
+          }
+        ]
+      }
+    ],
+    "credit": true
+  }
+}

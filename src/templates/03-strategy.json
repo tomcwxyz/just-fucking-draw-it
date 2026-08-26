@@ -1,0 +1,112 @@
+{
+  "template": {
+    "id": "strategy",
+    "title": "The Strategy",
+    "description": "Training, process and listening crossed out in favour of the shiny thing.",
+    "tags": [
+      "strategy",
+      "transformation",
+      "ai"
+    ],
+    "order": 3
+  },
+  "strip": {
+    "v": 1,
+    "assetSet": 3,
+    "format": "square",
+    "layout": "single",
+    "palette": "cream",
+    "poster": {
+      "number": 3,
+      "title": "THE STRATEGY",
+      "issue": "№ 03 · STRATEGY",
+      "footer": "tomcw.xyz",
+      "caption": "\"Just f*cking AI it.\"",
+      "captionY": 929.167,
+      "ruleY": 875.0
+    },
+    "panels": [
+      {
+        "id": "panel-1",
+        "background": "background/plain",
+        "layers": [
+          {
+            "w": 760,
+            "h": 540,
+            "header": "STRATEGY 2026—2030",
+            "big": "A.I.",
+            "bigSize": 240,
+            "crossed": [
+              "staff training",
+              "better processes",
+              "listening to users"
+            ],
+            "id": "strategy-01-whiteboard",
+            "type": "whiteboard",
+            "x": 183.333,
+            "y": 183.333,
+            "scale": 0.8333
+          },
+          {
+            "scale": 0.8333,
+            "shirt": "ink",
+            "lower": "suit",
+            "hair": "side",
+            "expression": "smug",
+            "arm": "point",
+            "id": "strategy-02-figure",
+            "type": "figure",
+            "x": 887.5,
+            "y": 625.0
+          },
+          {
+            "id": "strategy-03-rule",
+            "type": "shape",
+            "kind": "line",
+            "x": 100.0,
+            "y": 816.667,
+            "ink": "ink",
+            "data": {
+              "x2": 900.0,
+              "y2": 816.667,
+              "width": 2.0833333333333335
+            }
+          },
+          {
+            "scale": 0.5,
+            "shirt": "green",
+            "hair": "flat",
+            "expression": "neutral",
+            "id": "strategy-04-figure",
+            "type": "figure",
+            "x": 116.667,
+            "y": 708.333
+          },
+          {
+            "scale": 0.4167,
+            "shirt": "mustard",
+            "hair": "none",
+            "expression": "neutral",
+            "id": "strategy-05-figure",
+            "type": "figure",
+            "x": 83.333,
+            "y": 741.667
+          },
+          {
+            "fontSize": 28,
+            "tailX": 250,
+            "skew": -10,
+            "id": "strategy-06-bubble",
+            "type": "bubble",
+            "x": 575.0,
+            "y": 54.167,
+            "scale": 0.8333,
+            "text": "\"I think we've finally cracked\nour transformation plan.\"",
+            "tail": "bottom"
+          }
+        ]
+      }
+    ],
+    "credit": true
+  }
+}

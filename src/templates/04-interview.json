@@ -1,0 +1,119 @@
+{
+  "template": {
+    "id": "interview",
+    "title": "The Interview",
+    "description": "A behavioural question answered with the name of a tool.",
+    "tags": [
+      "hiring",
+      "ai",
+      "work"
+    ],
+    "order": 4
+  },
+  "strip": {
+    "v": 1,
+    "assetSet": 3,
+    "format": "square",
+    "layout": "single",
+    "palette": "cream",
+    "poster": {
+      "number": 4,
+      "title": "THE INTERVIEW",
+      "issue": "№ 04 · INTERVIEW",
+      "footer": "tomcw.xyz",
+      "caption": "\"Just f*cking AI it.\"",
+      "captionY": 929.167,
+      "ruleY": 875.0
+    },
+    "panels": [
+      {
+        "id": "panel-1",
+        "background": "background/plain",
+        "layers": [
+          {
+            "scale": 0.65,
+            "shirt": "green",
+            "hair": "flat",
+            "expression": "neutral",
+            "arm": "down",
+            "id": "interview-01-figure",
+            "type": "figure",
+            "x": 308.333,
+            "y": 525.0
+          },
+          {
+            "scale": 0.6,
+            "shirt": "mustard",
+            "hair": "flat",
+            "expression": "surprised",
+            "arm": "down",
+            "id": "interview-02-figure",
+            "type": "figure",
+            "x": 408.333,
+            "y": 533.333
+          },
+          {
+            "w": 560,
+            "groundY": 160,
+            "legInset": 30,
+            "id": "interview-03-desk",
+            "type": "desk",
+            "x": 266.667,
+            "y": 683.333,
+            "scale": 0.8333
+          },
+          {
+            "scale": 0.75,
+            "shirt": "accent",
+            "hair": "flat",
+            "expression": "happy",
+            "arm": "down",
+            "id": "interview-04-figure",
+            "type": "figure",
+            "x": 650.0,
+            "y": 512.5
+          },
+          {
+            "id": "interview-05-rule",
+            "type": "shape",
+            "kind": "line",
+            "x": 100.0,
+            "y": 816.667,
+            "ink": "ink",
+            "data": {
+              "x2": 900.0,
+              "y2": 816.667,
+              "width": 2.0833333333333335
+            }
+          },
+          {
+            "fontSize": 26,
+            "tailX": 270,
+            "skew": 20,
+            "id": "interview-06-bubble",
+            "type": "bubble",
+            "x": 66.667,
+            "y": 195.833,
+            "scale": 0.8333,
+            "text": "\"Tell us about a time you\nled a team through a really\ndifficult organisational change.\"",
+            "tail": "bottom"
+          },
+          {
+            "fontSize": 32,
+            "bold": true,
+            "tailX": 180,
+            "skew": -10,
+            "id": "interview-07-bubble",
+            "type": "bubble",
+            "x": 500.0,
+            "y": 54.167,
+            "scale": 0.8333,
+            "text": "\"I'd use AI for that.\"\n(long pause)",
+            "tail": "bottom"
+          }
+        ]
+      }
+    ],
+    "credit": true
+  }
+}

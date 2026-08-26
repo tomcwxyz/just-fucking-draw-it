@@ -1,0 +1,164 @@
+{
+  "template": {
+    "id": "standup",
+    "title": "The Standup",
+    "description": "The stand-up where the tool gets more attention than the work.",
+    "tags": [
+      "meetings",
+      "teams",
+      "ai"
+    ],
+    "order": 6
+  },
+  "strip": {
+    "v": 1,
+    "assetSet": 3,
+    "format": "square",
+    "layout": "single",
+    "palette": "cream",
+    "poster": {
+      "number": 6,
+      "title": "THE STANDUP",
+      "issue": "№ 06 · THE STANDUP",
+      "footer": "tomcw.xyz",
+      "caption": "\"Just f*cking AI it.\"",
+      "captionY": 866.667,
+      "ruleY": 808.333
+    },
+    "panels": [
+      {
+        "id": "panel-1",
+        "background": "background/plain",
+        "layers": [
+          {
+            "scale": 0.5167,
+            "shirt": "green",
+            "hair": "flat",
+            "expression": "smug",
+            "arm": "raised",
+            "id": "standup-01-figure",
+            "type": "figure",
+            "x": 195.833,
+            "y": 540.0
+          },
+          {
+            "scale": 0.5,
+            "shirt": "mustard",
+            "hair": "side",
+            "expression": "zen",
+            "arm": "down",
+            "id": "standup-02-figure",
+            "type": "figure",
+            "x": 345.833,
+            "y": 548.333
+          },
+          {
+            "scale": 0.5167,
+            "shirt": "accent",
+            "hair": "spiky",
+            "expression": "smug",
+            "arm": "down",
+            "id": "standup-03-figure",
+            "type": "figure",
+            "x": 495.833,
+            "y": 541.667
+          },
+          {
+            "scale": 0.5,
+            "shirt": "teal",
+            "hair": "flat",
+            "expression": "happy",
+            "arm": "down",
+            "id": "standup-04-figure",
+            "type": "figure",
+            "x": 645.833,
+            "y": 548.333
+          },
+          {
+            "scale": 0.5167,
+            "shirt": "ink",
+            "hair": "none",
+            "expression": "zen",
+            "arm": "down",
+            "lower": "suit",
+            "id": "standup-05-figure",
+            "type": "figure",
+            "x": 795.833,
+            "y": 543.333
+          },
+          {
+            "w": 960,
+            "groundY": 78,
+            "legInset": 40,
+            "id": "standup-06-desk",
+            "type": "desk",
+            "x": 100.0,
+            "y": 685.0,
+            "scale": 0.8333
+          },
+          {
+            "text": "\"AI'd it.\"",
+            "font": "serif",
+            "size": 22,
+            "align": "middle",
+            "id": "standup-07-label",
+            "type": "label",
+            "x": 345.833,
+            "y": 500.0,
+            "scale": 0.8333,
+            "ink": "ink"
+          },
+          {
+            "text": "\"AI'd it.\"",
+            "font": "serif",
+            "size": 22,
+            "align": "middle",
+            "id": "standup-08-label",
+            "type": "label",
+            "x": 495.833,
+            "y": 490.0,
+            "scale": 0.8333,
+            "ink": "ink"
+          },
+          {
+            "text": "\"AI'd it.\"",
+            "font": "serif",
+            "size": 22,
+            "align": "middle",
+            "id": "standup-09-label",
+            "type": "label",
+            "x": 645.833,
+            "y": 500.0,
+            "scale": 0.8333,
+            "ink": "ink"
+          },
+          {
+            "text": "\"...AI'd the\nstand-up.\"",
+            "font": "serif",
+            "size": 22,
+            "align": "middle",
+            "id": "standup-10-label",
+            "type": "label",
+            "x": 795.833,
+            "y": 493.333,
+            "scale": 0.8333,
+            "ink": "ink"
+          },
+          {
+            "fontSize": 28,
+            "tailX": 150,
+            "skew": 30,
+            "id": "standup-11-bubble",
+            "type": "bubble",
+            "x": 91.667,
+            "y": 316.667,
+            "scale": 0.8333,
+            "text": "\"Quick round —\nwhat did everyone\nship yesterday?\"",
+            "tail": "bottom"
+          }
+        ]
+      }
+    ],
+    "credit": true
+  }
+}

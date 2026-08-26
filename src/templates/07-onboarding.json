@@ -1,0 +1,105 @@
+{
+  "template": {
+    "id": "onboarding",
+    "title": "The Onboarding",
+    "description": "A warm welcome to the machine that now knows the process better than anyone.",
+    "tags": [
+      "onboarding",
+      "work",
+      "ai"
+    ],
+    "order": 7
+  },
+  "strip": {
+    "v": 1,
+    "assetSet": 3,
+    "format": "square",
+    "layout": "single",
+    "palette": "cream",
+    "poster": {
+      "number": 7,
+      "title": "THE ONBOARDING",
+      "issue": "№ 07 · THE ONBOARDING",
+      "footer": "tomcw.xyz",
+      "caption": "\"Just f*cking AI it.\"",
+      "captionY": 866.667,
+      "ruleY": 808.333
+    },
+    "panels": [
+      {
+        "id": "panel-1",
+        "background": "background/plain",
+        "layers": [
+          {
+            "scale": 0.7083,
+            "shirt": "mustard",
+            "hair": "flat",
+            "expression": "worried",
+            "arm": "down",
+            "id": "onboarding-01-figure",
+            "type": "figure",
+            "x": 250.0,
+            "y": 510.0
+          },
+          {
+            "scale": 0.5167,
+            "color": "muted",
+            "expression": "happy",
+            "id": "onboarding-02-robot",
+            "type": "robot",
+            "x": 391.667,
+            "y": 510.0
+          },
+          {
+            "w": 520,
+            "groundY": 100,
+            "legInset": 40,
+            "id": "onboarding-03-desk",
+            "type": "desk",
+            "x": 125.0,
+            "y": 666.667,
+            "scale": 0.8333
+          },
+          {
+            "scale": 0.8333,
+            "shirt": "ink",
+            "lower": "suit",
+            "hair": "side",
+            "expression": "smug",
+            "arm": "point",
+            "id": "onboarding-04-figure",
+            "type": "figure",
+            "x": 779.167,
+            "y": 454.167,
+            "flipX": true
+          },
+          {
+            "fontSize": 26,
+            "tailX": 480,
+            "skew": 30,
+            "id": "onboarding-05-bubble",
+            "type": "bubble",
+            "x": 500.0,
+            "y": 125.0,
+            "scale": 0.8333,
+            "text": "\"This is your onboarding buddy.\nHe never sleeps, never books\nleave, and never disagrees.\"",
+            "tail": "bottom"
+          },
+          {
+            "fontSize": 26,
+            "tailX": 180,
+            "skew": 10,
+            "id": "onboarding-06-bubble",
+            "type": "bubble",
+            "x": 100.0,
+            "y": 300.0,
+            "scale": 0.8333,
+            "text": "\"...is it just me,\nor is that a laptop?\"",
+            "tail": "bottom"
+          }
+        ]
+      }
+    ],
+    "credit": true
+  }
+}

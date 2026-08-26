@@ -1,0 +1,14 @@
+{
+  "name": "just-fucking-draw-it",
+  "private": true,
+  "version": "0.4.0",
+  "type": "module",
+  "scripts": {
+    "dev": "python3 -m http.server 4173",
+    "build": "python3 scripts/build.py",
+    "test:share": "node tests/share.mjs",
+    "test:browser": "python3 tests/smoke.py && python3 tests/export_and_mobile.py",
+    "generate:templates": "python3 scripts/generate_v3_templates.py"
+  },
+  "description": "Cartoons for things that should have been obvious in words."
+}

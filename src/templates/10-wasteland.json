@@ -1,0 +1,90 @@
+{
+  "template": {
+    "id": "wasteland",
+    "title": "The Wasteland",
+    "description": "Efficiency reaches 100%. Everything else has gone.",
+    "tags": [
+      "efficiency",
+      "ai",
+      "transformation"
+    ],
+    "order": 10
+  },
+  "strip": {
+    "v": 1,
+    "assetSet": 3,
+    "format": "square",
+    "layout": "single",
+    "palette": "cream",
+    "poster": {
+      "number": 10,
+      "title": "THE WASTELAND",
+      "issue": "№ 10 · THE WASTELAND",
+      "footer": "tomcw.xyz",
+      "caption": "\"Just f*cking AI it.\"",
+      "captionY": 929.167,
+      "ruleY": 875.0
+    },
+    "panels": [
+      {
+        "id": "panel-1",
+        "background": "background/plain",
+        "layers": [
+          {
+            "w": 1000,
+            "id": "wasteland-01-wasteland",
+            "type": "wasteland",
+            "x": 83.333,
+            "y": 733.333,
+            "scale": 0.8333
+          },
+          {
+            "scale": 0.75,
+            "shirt": "accent",
+            "hair": "flat",
+            "expression": "zen",
+            "arm": "down",
+            "id": "wasteland-02-figure",
+            "type": "figure",
+            "x": 333.333,
+            "y": 575.0
+          },
+          {
+            "scale": 0.7083,
+            "color": "muted",
+            "expression": "happy",
+            "id": "wasteland-03-robot",
+            "type": "robot",
+            "x": 650.0,
+            "y": 510.0
+          },
+          {
+            "fontSize": 28,
+            "tailX": 110,
+            "skew": 0,
+            "id": "wasteland-04-bubble",
+            "type": "bubble",
+            "x": 583.333,
+            "y": 208.333,
+            "scale": 0.8333,
+            "text": "\"Efficiency:\n100%.\"",
+            "tail": "bottom"
+          },
+          {
+            "fontSize": 28,
+            "tailX": 180,
+            "skew": 0,
+            "id": "wasteland-05-bubble",
+            "type": "bubble",
+            "x": 191.667,
+            "y": 300.0,
+            "scale": 0.8333,
+            "text": "\"...did we win?\"",
+            "tail": "bottom"
+          }
+        ]
+      }
+    ],
+    "credit": true
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "template": {
+    "id": "funding",
+    "title": "The Funding",
+    "description": "AI writes the bid. AI reads the bid. Nothing gets better.",
+    "tags": [
+      "funding",
+      "ai",
+      "charities"
+    ],
+    "order": 9
+  },
+  "strip": {
+    "v": 1,
+    "assetSet": 3,
+    "format": "square",
+    "layout": "single",
+    "palette": "cream",
+    "poster": {
+      "number": 9,
+      "title": "THE FUNDING",
+      "issue": "№ 09 · THE FUNDING",
+      "footer": "tomcw.xyz",
+      "caption": "\"Just f*cking AI it.\"",
+      "captionY": 866.667,
+      "ruleY": 808.333
+    },
+    "panels": [
+      {
+        "id": "panel-1",
+        "background": "background/plain",
+        "layers": [
+          {
+            "scale": 0.6167,
+            "shirt": "accent",
+            "hair": "flat",
+            "expression": "happy",
+            "arm": "rub",
+            "chest": "AI",
+            "id": "funding-01-figure",
+            "type": "figure",
+            "x": 500.0,
+            "y": 537.5
+          },
+          {
+            "text": "£250,000",
+            "font": "serif",
+            "size": 34,
+            "align": "middle",
+            "italic": false,
+            "id": "funding-02-label",
+            "type": "label",
+            "x": 500.0,
+            "y": 456.667,
+            "scale": 0.8333,
+            "ink": "accent"
+          },
+          {
+            "text": "→",
+            "font": "serif",
+            "size": 30,
+            "align": "middle",
+            "italic": false,
+            "id": "funding-03-label",
+            "type": "label",
+            "x": 423.333,
+            "y": 526.667,
+            "scale": 0.8333,
+            "ink": "ink"
+          },
+          {
+            "text": "←",
+            "font": "serif",
+            "size": 30,
+            "align": "middle",
+            "italic": false,
+            "id": "funding-04-label",
+            "type": "label",
+            "x": 576.667,
+            "y": 526.667,
+            "scale": 0.8333,
+            "ink": "ink"
+          },
+          {
+            "scale": 0.6667,
+            "shirt": "green",
+            "hair": "flat",
+            "expression": "smug",
+            "arm": "down",
+            "id": "funding-05-figure",
+            "type": "figure",
+            "x": 208.333,
+            "y": 512.5
+          },
+          {
+            "w": 320,
+            "groundY": 95,
+            "legInset": 32,
+            "id": "funding-06-desk",
+            "type": "desk",
+            "x": 91.667,
+            "y": 670.833,
+            "scale": 0.8333
+          },
+          {
+            "scale": 0.75,
+            "label": "A.I.",
+            "id": "funding-07-laptop",
+            "type": "laptop",
+            "x": 225.0,
+            "y": 598.333
+          },
+          {
+            "scale": 0.6667,
+            "shirt": "ink",
+            "lower": "suit",
+            "hair": "side",
+            "expression": "smug",
+            "arm": "down",
+            "id": "funding-08-figure",
+            "type": "figure",
+            "x": 791.667,
+            "y": 512.5
+          },
+          {
+            "w": 320,
+            "groundY": 95,
+            "legInset": 32,
+            "id": "funding-09-desk",
+            "type": "desk",
+            "x": 641.667,
+            "y": 670.833,
+            "scale": 0.8333
+          },
+          {
+            "scale": 0.75,
+            "label": "A.I.",
+            "id": "funding-10-laptop",
+            "type": "laptop",
+            "x": 775.0,
+            "y": 598.333
+          },
+          {
+            "text": "( and nothing got better )",
+            "font": "serif",
+            "size": 19,
+            "align": "middle",
+            "id": "funding-11-label",
+            "type": "label",
+            "x": 500.0,
+            "y": 754.167,
+            "scale": 0.8333,
+            "ink": "ink"
+          },
+          {
+            "fontSize": 26,
+            "tailX": 195,
+            "skew": 18,
+            "id": "funding-12-bubble",
+            "type": "bubble",
+            "x": 79.167,
+            "y": 237.5,
+            "scale": 0.8333,
+            "text": "\"We had AI\nwrite the bid.\"",
+            "tail": "bottom"
+          },
+          {
+            "fontSize": 26,
+            "tailX": 130,
+            "skew": -8,
+            "id": "funding-13-bubble",
+            "type": "bubble",
+            "x": 633.333,
+            "y": 208.333,
+            "scale": 0.8333,
+            "text": "\"And we had AI\nread it.\"",
+            "tail": "bottom"
+          }
+        ]
+      }
+    ],
+    "credit": true
+  }
+}

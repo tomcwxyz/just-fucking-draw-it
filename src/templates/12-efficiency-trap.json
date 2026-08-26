@@ -1,0 +1,193 @@
+{
+  "template": {
+    "id": "efficiency-trap",
+    "title": "The Efficiency Trap",
+    "description": "Automating your way further into a job nobody should be doing.",
+    "tags": [
+      "efficiency",
+      "automation",
+      "work"
+    ],
+    "order": 12
+  },
+  "strip": {
+    "v": 1,
+    "assetSet": 3,
+    "format": "square",
+    "layout": "single",
+    "palette": "cream",
+    "poster": {
+      "number": 12,
+      "title": "THE EFFICIENCY TRAP",
+      "issue": "№ 12 · EFFICIENCY TRAP",
+      "footer": "tomcw.xyz",
+      "caption": "\"Just f*cking AI it.\"",
+      "captionY": 929.167,
+      "ruleY": 875.0
+    },
+    "panels": [
+      {
+        "id": "panel-1",
+        "background": "background/plain",
+        "layers": [
+          {
+            "text": "BEFORE",
+            "size": 14,
+            "font": "mono",
+            "align": "middle",
+            "italic": false,
+            "id": "efficiency-trap-01-label",
+            "type": "label",
+            "x": 262.5,
+            "y": 175.0,
+            "scale": 0.8333,
+            "ink": "ink"
+          },
+          {
+            "text": "AFTER",
+            "size": 14,
+            "font": "mono",
+            "align": "middle",
+            "italic": false,
+            "id": "efficiency-trap-02-label",
+            "type": "label",
+            "x": 737.5,
+            "y": 175.0,
+            "scale": 0.8333,
+            "ink": "ink"
+          },
+          {
+            "scale": 0.5667,
+            "shirt": "green",
+            "expression": "happy",
+            "arm": "down",
+            "hair": "flat",
+            "lower": "block",
+            "chest": "",
+            "id": "efficiency-trap-03-figure",
+            "type": "figure",
+            "x": 250.0,
+            "y": 466.667,
+            "flipX": false
+          },
+          {
+            "w": 360,
+            "groundY": 85,
+            "legInset": 35,
+            "id": "efficiency-trap-04-desk",
+            "type": "desk",
+            "x": 108.333,
+            "y": 641.667,
+            "scale": 0.8333
+          },
+          {
+            "scale": 0.625,
+            "label": "A.I.",
+            "id": "efficiency-trap-05-laptop",
+            "type": "laptop",
+            "x": 258.333,
+            "y": 575.0
+          },
+          {
+            "scale": 0.5667,
+            "shirt": "green",
+            "expression": "worried",
+            "arm": "down",
+            "hair": "flat",
+            "lower": "block",
+            "chest": "",
+            "id": "efficiency-trap-06-figure",
+            "type": "figure",
+            "x": 733.333,
+            "y": 458.333,
+            "flipX": false
+          },
+          {
+            "w": 360,
+            "groundY": 85,
+            "legInset": 35,
+            "id": "efficiency-trap-07-desk",
+            "type": "desk",
+            "x": 583.333,
+            "y": 641.667,
+            "scale": 0.8333
+          },
+          {
+            "scale": 0.625,
+            "label": "A.I.",
+            "id": "efficiency-trap-08-laptop",
+            "type": "laptop",
+            "x": 733.333,
+            "y": 575.0
+          },
+          {
+            "text": "one pointless process",
+            "size": 19,
+            "font": "serif",
+            "align": "middle",
+            "italic": true,
+            "id": "efficiency-trap-09-label",
+            "type": "label",
+            "x": 262.5,
+            "y": 737.5,
+            "scale": 0.8333,
+            "ink": "ink"
+          },
+          {
+            "text": "two pointless processes",
+            "size": 19,
+            "font": "serif",
+            "align": "middle",
+            "italic": true,
+            "id": "efficiency-trap-10-label",
+            "type": "label",
+            "x": 737.5,
+            "y": 737.5,
+            "scale": 0.8333,
+            "ink": "ink"
+          },
+          {
+            "fontSize": 26,
+            "tailX": 185,
+            "skew": 18,
+            "bold": false,
+            "tail": "bottom",
+            "id": "efficiency-trap-11-bubble",
+            "type": "bubble",
+            "x": 104.167,
+            "y": 237.5,
+            "scale": 0.8333,
+            "text": "\"I automated it!\""
+          },
+          {
+            "fontSize": 25,
+            "tailX": 150,
+            "skew": -10,
+            "bold": false,
+            "tail": "bottom",
+            "id": "efficiency-trap-12-bubble",
+            "type": "bubble",
+            "x": 608.333,
+            "y": 216.667,
+            "scale": 0.8333,
+            "text": "\"Why do I have twice\nas much work?\""
+          },
+          {
+            "text": "→",
+            "size": 50,
+            "font": "serif",
+            "align": "middle",
+            "italic": false,
+            "id": "efficiency-trap-13-label",
+            "type": "label",
+            "x": 500.0,
+            "y": 550.0,
+            "scale": 0.8333,
+            "ink": "ink"
+          }
+        ]
+      }
+    ],
+    "credit": true
+  }
+}

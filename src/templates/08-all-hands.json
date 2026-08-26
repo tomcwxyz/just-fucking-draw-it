@@ -1,0 +1,184 @@
+{
+  "template": {
+    "id": "all-hands",
+    "title": "The All-Hands",
+    "description": "Leadership invites questions. Everybody has learnt what not to ask.",
+    "tags": [
+      "leadership",
+      "meetings",
+      "work"
+    ],
+    "order": 8
+  },
+  "strip": {
+    "v": 1,
+    "assetSet": 3,
+    "format": "square",
+    "layout": "single",
+    "palette": "cream",
+    "poster": {
+      "number": 8,
+      "title": "THE ALL-HANDS",
+      "issue": "№ 08 · THE ALL-HANDS",
+      "footer": "tomcw.xyz",
+      "caption": "\"Just f*cking AI it.\"",
+      "captionY": 929.167,
+      "ruleY": 875.0
+    },
+    "panels": [
+      {
+        "id": "panel-1",
+        "background": "background/plain",
+        "layers": [
+          {
+            "w": 740,
+            "h": 470,
+            "header": "ALL-HANDS · Q3",
+            "big": "A.I.",
+            "bigSize": 210,
+            "crossed": [
+              "headcount",
+              "the roadmap",
+              "your bonus"
+            ],
+            "id": "all-hands-01-whiteboard",
+            "type": "whiteboard",
+            "x": 191.667,
+            "y": 125.0,
+            "scale": 0.8333
+          },
+          {
+            "scale": 0.5167,
+            "shirt": "ink",
+            "lower": "suit",
+            "hair": "flat",
+            "expression": "smug",
+            "arm": "raised",
+            "id": "all-hands-02-figure",
+            "type": "figure",
+            "x": 500.0,
+            "y": 583.333
+          },
+          {
+            "id": "all-hands-03-rule",
+            "type": "shape",
+            "kind": "line",
+            "x": 100.0,
+            "y": 754.167,
+            "ink": "ink",
+            "data": {
+              "x2": 900.0,
+              "y2": 754.167,
+              "width": 2.0833333333333335
+            }
+          },
+          {
+            "scale": 0.25,
+            "shirt": "green",
+            "hair": "flat",
+            "expression": "neutral",
+            "id": "all-hands-04-figure",
+            "type": "figure",
+            "x": 145.833,
+            "y": 715.0
+          },
+          {
+            "scale": 0.25,
+            "shirt": "accent",
+            "hair": "spiky",
+            "expression": "neutral",
+            "id": "all-hands-05-figure",
+            "type": "figure",
+            "x": 225.0,
+            "y": 718.333
+          },
+          {
+            "scale": 0.25,
+            "shirt": "mustard",
+            "hair": "side",
+            "expression": "sad",
+            "id": "all-hands-06-figure",
+            "type": "figure",
+            "x": 304.167,
+            "y": 715.0
+          },
+          {
+            "scale": 0.25,
+            "shirt": "teal",
+            "hair": "flat",
+            "expression": "neutral",
+            "id": "all-hands-07-figure",
+            "type": "figure",
+            "x": 383.333,
+            "y": 718.333
+          },
+          {
+            "scale": 0.25,
+            "shirt": "green",
+            "hair": "none",
+            "expression": "neutral",
+            "id": "all-hands-08-figure",
+            "type": "figure",
+            "x": 616.667,
+            "y": 716.667
+          },
+          {
+            "scale": 0.25,
+            "shirt": "mustard",
+            "hair": "flat",
+            "expression": "worried",
+            "id": "all-hands-09-figure",
+            "type": "figure",
+            "x": 695.833,
+            "y": 715.0
+          },
+          {
+            "scale": 0.25,
+            "shirt": "accent",
+            "hair": "side",
+            "expression": "neutral",
+            "id": "all-hands-10-figure",
+            "type": "figure",
+            "x": 775.0,
+            "y": 718.333
+          },
+          {
+            "scale": 0.25,
+            "shirt": "ink",
+            "hair": "flat",
+            "expression": "sad",
+            "id": "all-hands-11-figure",
+            "type": "figure",
+            "x": 850.0,
+            "y": 715.0
+          },
+          {
+            "fontSize": 26,
+            "tailX": 90,
+            "skew": -20,
+            "id": "all-hands-12-bubble",
+            "type": "bubble",
+            "x": 575.0,
+            "y": 550.0,
+            "scale": 0.8333,
+            "text": "\"Any questions?\"",
+            "tail": "bottom"
+          },
+          {
+            "text": "( silence )",
+            "font": "serif",
+            "size": 24,
+            "align": "middle",
+            "id": "all-hands-13-label",
+            "type": "label",
+            "x": 500.0,
+            "y": 816.667,
+            "scale": 0.8333,
+            "ink": "ink"
+          }
+        ]
+      }
+    ],
+    "credit": true
+  }
+}

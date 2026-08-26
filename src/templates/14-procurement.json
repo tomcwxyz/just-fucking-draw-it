@@ -1,0 +1,108 @@
+{
+  "template": {
+    "id": "procurement",
+    "title": "The Procurement",
+    "description": "Eighteen months and a scoring matrix later, it still does not do the thing.",
+    "tags": [
+      "procurement",
+      "technology",
+      "organisations"
+    ],
+    "order": 14
+  },
+  "strip": {
+    "v": 1,
+    "assetSet": 3,
+    "format": "square",
+    "layout": "single",
+    "palette": "cream",
+    "poster": {
+      "number": 14,
+      "title": "THE PROCUREMENT",
+      "issue": "№ 14 · PROCUREMENT",
+      "footer": "tomcw.xyz",
+      "caption": "\"Just f*cking AI it.\"",
+      "captionY": 929.167,
+      "ruleY": 875.0
+    },
+    "panels": [
+      {
+        "id": "panel-1",
+        "background": "background/plain",
+        "layers": [
+          {
+            "w": 650,
+            "h": 500,
+            "header": "SCORING MATRIX",
+            "big": "96.4%",
+            "crossed": [
+              "what users asked for",
+              "whether it works"
+            ],
+            "bigSize": 150,
+            "id": "procurement-01-whiteboard",
+            "type": "whiteboard",
+            "x": 150.0,
+            "y": 195.833,
+            "scale": 0.8333
+          },
+          {
+            "scale": 0.65,
+            "shirt": "ink",
+            "expression": "smug",
+            "arm": "point",
+            "hair": "flat",
+            "lower": "suit",
+            "chest": "",
+            "id": "procurement-02-figure",
+            "type": "figure",
+            "x": 833.333,
+            "y": 575.0,
+            "flipX": true
+          },
+          {
+            "scale": 0.4167,
+            "shirt": "green",
+            "expression": "worried",
+            "arm": "down",
+            "hair": "flat",
+            "lower": "block",
+            "chest": "",
+            "id": "procurement-03-figure",
+            "type": "figure",
+            "x": 108.333,
+            "y": 695.833,
+            "flipX": false
+          },
+          {
+            "fontSize": 26,
+            "tailX": 245,
+            "skew": -12,
+            "bold": false,
+            "tail": "bottom",
+            "id": "procurement-04-bubble",
+            "type": "bubble",
+            "x": 566.667,
+            "y": 75.0,
+            "scale": 0.8333,
+            "text": "\"After eighteen months,\nwe selected the best solution.\""
+          },
+          {
+            "text": "it does not do the thing",
+            "size": 24,
+            "font": "serif",
+            "align": "middle",
+            "italic": true,
+            "id": "procurement-05-label",
+            "type": "label",
+            "x": 358.333,
+            "y": 708.333,
+            "scale": 0.8333,
+            "ink": "accent"
+          }
+        ]
+      }
+    ],
+    "credit": true
+  }
+}
